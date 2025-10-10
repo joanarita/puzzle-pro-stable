@@ -1,0 +1,403 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Puzzle Pro Neon Design System - Dark Theme Inspired
+All colors MUST be HSL - Neon Dark Aesthetic
+*/
+
+@layer base {
+  :root {
+    /* Neon Dark Theme - Inspired by reference image */
+    
+    /* Page Structure - All Dark */
+    --bg-page: 210 100% 6%;              /* Very dark blue background */
+    --bg-hero: 210 100% 8%;              /* Slightly lighter dark hero */
+    --bg-sidebar: 210 100% 4%;           /* Even darker sidebar */
+    --surface: 210 50% 12%;              /* Dark card background */
+    --surface-alt: 210 45% 10%;          /* Alternative dark surface */
+    
+    /* Main colors - Dark theme */
+    --background: 210 100% 6%;           /* Dark page background */
+    --foreground: 0 0% 95%;              /* Light text on dark */
+
+    /* Card System - Dark with neon accents */
+    --card: 210 50% 12%;                 /* Dark cards */
+    --card-foreground: 0 0% 95%;         /* Light text on dark cards */
+    --card-hover: 210 45% 15%;           /* Lighter on hover */
+
+    /* Popover - Dark */
+    --popover: 210 50% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Primary Brand - Neon Cyan */
+    --primary: 185 100% 50%;             /* Bright neon cyan */
+    --primary-hover: 185 100% 60%;
+    --primary-foreground: 210 100% 6%;
+    --primary-muted: 185 100% 8%;
+
+    /* Secondary - Neon Purple */
+    --secondary: 280 100% 70%;           /* Bright neon purple/magenta */
+    --secondary-hover: 280 100% 80%;
+    --secondary-foreground: 210 100% 6%;
+
+    /* Accent - Neon Cyan (same as primary) */
+    --accent: 185 100% 50%;              /* Bright neon cyan */
+    --accent-hover: 185 100% 60%;
+    --accent-foreground: 210 100% 6%;
+    --accent-muted: 185 50% 8%;
+
+    /* Success - Neon Green */
+    --success: 120 100% 50%;             /* Bright neon green */
+    --success-hover: 120 100% 60%;
+    --success-foreground: 210 100% 6%;
+    --success-muted: 120 50% 8%;
+
+    /* Warning - Neon Orange */
+    --warning: 30 100% 60%;              /* Bright neon orange */
+    --warning-hover: 30 100% 70%;
+    --warning-foreground: 210 100% 6%;
+    --warning-muted: 30 50% 8%;
+
+    /* Text System - Light on Dark */
+    --text-primary: 0 0% 95%;            /* Light titles on dark */
+    --text-secondary: 0 0% 80%;          /* Secondary light text - increased for better contrast */
+    --text-hero: 0 0% 100%;              /* White text in hero */
+    --muted: 210 30% 15%;                /* Dark muted backgrounds */
+    --muted-foreground: 0 0% 75%;        /* Muted light text - increased for better contrast */
+    --text-subtle: 0 0% 65%;             /* Subtle light text - increased for better contrast */
+
+    /* Destructive - Neon Red */
+    --destructive: 0 100% 60%;           /* Bright neon red */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and Inputs - Dark with neon */
+    --border: 210 30% 20%;               /* Dark borders with cyan tint */
+    --border-strong: 185 50% 30%;        /* Stronger neon borders */
+    --input: 210 40% 15%;                /* Dark inputs */
+    --ring: 185 100% 50%;                /* Neon cyan ring */
+
+    /* Radius System */
+    --radius: 1rem;                      /* 16px rounded corners */
+    --radius-sm: 0.5rem;
+    --radius-lg: 1.25rem;
+
+    /* Neon Gradients */
+    --gradient-primary: linear-gradient(90deg, hsl(185 100% 50%), hsl(280 100% 70%));
+    --gradient-accent: linear-gradient(90deg, hsl(280 100% 70%), hsl(185 100% 50%));
+    --gradient-hero: linear-gradient(180deg, hsl(210 100% 8%), hsl(210 90% 6%));
+    --gradient-card: linear-gradient(145deg, hsl(210 50% 12%), hsl(210 45% 10%));
+    --gradient-subtle: linear-gradient(180deg, hsl(210 45% 10%), hsl(210 100% 6%));
+    
+    /* Neon Theme Role Gradients */
+    --gradient-comercial: linear-gradient(135deg, hsl(210 100% 8%), hsl(185 100% 50% / 0.1));
+    --gradient-kam: linear-gradient(135deg, hsl(210 100% 8%), hsl(280 100% 70% / 0.1));
+    --gradient-coordenacao: linear-gradient(135deg, hsl(210 100% 8%), hsl(120 100% 50% / 0.1));
+    --gradient-direcao: linear-gradient(135deg, hsl(210 100% 8%), hsl(30 100% 60% / 0.1));
+
+    /* Neon Shadows and Glows */
+    --shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.7), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+    --shadow-glow: 0 0 40px hsl(185 100% 50% / 0.4), 0 0 20px hsl(185 100% 50% / 0.6);
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.6), 0 0 1px hsl(185 100% 50% / 0.2);
+    --shadow-card-hover: 0 12px 32px rgba(0, 0, 0, 0.8), 0 0 20px hsl(185 100% 50% / 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    /* Energy Effects */
+    --energy-glow: 0 0 20px var(--accent), 0 0 40px var(--accent), 0 0 60px var(--accent);
+    --energy-pulse: 0 0 0 rgba(0, 230, 255, 0.4);
+
+    /* Sidebar - Neon Dark */
+    --sidebar-background: 210 100% 4%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 185 100% 50%;
+    --sidebar-primary-foreground: 210 100% 6%;
+    --sidebar-accent: hsl(210 40% 15%);
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 185 50% 20%;
+    --sidebar-ring: 185 100% 50%;
+  }
+
+  .dark {
+    /* Dark theme inherits from corporate theme */
+    --background: 210 70% 14%;
+    --foreground: 0 0% 100%;
+    --card: 210 65% 18%;
+    --card-foreground: 0 0% 100%;
+    --popover: 210 65% 18%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 185 100% 50%;
+    --primary-foreground: 210 70% 14%;
+    --secondary: 210 10% 30%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 10% 25%;
+    --muted-foreground: 210 10% 65%;
+    --accent: 185 100% 50%;
+    --accent-foreground: 210 70% 14%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 20% 25%;
+    --input: 210 20% 25%;
+    --ring: 185 100% 50%;
+    --sidebar-background: 210 75% 12%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 185 100% 50%;
+    --sidebar-primary-foreground: 210 70% 14%;
+    --sidebar-accent: 210 20% 25%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 210 20% 25%;
+    --sidebar-ring: 185 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+
+  /* ========== WCAG 2.1 AA Accessibility Utilities ========== */
+  .card, .alert, .stat {
+    background: hsl(var(--card));
+    color: hsl(var(--card-foreground));
+    border: 1px solid hsl(var(--border));
+    box-shadow: var(--shadow-card);
+    border-radius: var(--radius-lg);
+  }
+
+  .card h1, .card h2, .card h3, .stat .value {
+    color: hsl(var(--card-foreground));
+  }
+
+  .card .label, .muted, .help-text {
+    color: hsl(var(--muted-foreground));
+  }
+
+  .text-primary-aa {
+    color: hsl(var(--foreground)) !important;
+  }
+
+  .text-secondary-aa {
+    color: hsl(var(--muted-foreground)) !important;
+  }
+
+  .text-tertiary-aa {
+    color: hsl(var(--text-subtle)) !important;
+  }
+
+  /* Badge color overrides */
+  .badge-gold {
+    background: #FDF6D8;
+    color: #7A5E00;
+    border: 1px solid #F2C94C;
+  }
+
+  /* Corporate typography styles */
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-foreground font-semibold;
+  }
+
+  .corporate-subtitle {
+    @apply text-muted-foreground;
+  }
+
+  .corporate-highlight {
+    @apply text-primary font-medium;
+  }
+  
+  /* Energy Lines Animation */
+  .energy-line {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .energy-line::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, hsl(var(--accent)), transparent);
+    animation: energy-flow 3s ease-in-out infinite;
+  }
+  
+  .energy-line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, hsl(var(--primary)), transparent);
+    animation: energy-flow-reverse 4s ease-in-out infinite;
+  }
+  
+  @keyframes energy-flow {
+    0% { left: -100%; }
+    50% { left: 100%; }
+    100% { left: 100%; }
+  }
+  
+  @keyframes energy-flow-reverse {
+    0% { right: -100%; }
+    60% { right: 100%; }
+    100% { right: 100%; }
+  }
+  
+  /* Floating Particles */
+  .energy-particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: hsl(var(--accent));
+    border-radius: 50%;
+    box-shadow: 0 0 6px hsl(var(--accent));
+    animation: float-particle 8s ease-in-out infinite;
+  }
+  
+  .energy-particle:nth-child(2) { animation-delay: -1s; left: 20%; }
+  .energy-particle:nth-child(3) { animation-delay: -2s; left: 40%; }
+  .energy-particle:nth-child(4) { animation-delay: -3s; left: 60%; }
+  .energy-particle:nth-child(5) { animation-delay: -4s; left: 80%; }
+  
+  @keyframes float-particle {
+    0%, 100% { 
+      transform: translateY(0px) scale(1);
+      opacity: 0.7;
+    }
+    25% {
+      transform: translateY(-20px) scale(1.2);
+      opacity: 1;
+    }
+    50% {
+      transform: translateY(-40px) scale(0.8);
+      opacity: 0.5;
+    }
+    75% {
+      transform: translateY(-20px) scale(1.1);
+      opacity: 0.8;
+    }
+  }
+  
+  /* Glow Effects */
+  .glow-card {
+    transition: all 0.3s ease;
+    border: 1px solid hsl(var(--border));
+  }
+  
+  .glow-card:hover {
+    box-shadow: var(--shadow), 0 0 30px hsl(var(--accent) / 0.15);
+    border-color: hsl(var(--accent) / 0.3);
+    transform: translateY(-2px);
+  }
+  
+  /* Geometric Lines */
+  .geometric-bg {
+    background-image: 
+      radial-gradient(circle at 20% 50%, hsl(var(--accent) / 0.05) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, hsl(var(--primary) / 0.05) 0%, transparent 50%);
+  }
+  
+  /* Connection Lines Between Cards */
+  .connection-line {
+    position: relative;
+  }
+  
+  .connection-line::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -24px;
+    width: 48px;
+    height: 1px;
+    background: linear-gradient(90deg, hsl(var(--accent)), transparent);
+    opacity: 0.6;
+    animation: pulse-line 2s ease-in-out infinite;
+  }
+  
+  @keyframes pulse-line {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.8; }
+  }
+  
+  /* Energy Icon Pulse */
+  .energy-icon {
+    animation: energy-pulse 2s ease-in-out infinite;
+  }
+  
+  @keyframes energy-pulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 hsl(var(--accent) / 0.4);
+    }
+    50% {
+      box-shadow: 0 0 0 10px hsl(var(--accent) / 0);
+    }
+  }
+  
+  /* Circuit Lines */
+  .circuit-line {
+    position: absolute;
+    width: 1px;
+    background: hsl(var(--accent) / 0.3);
+    animation: circuit-glow 3s ease-in-out infinite;
+  }
+  
+  @keyframes circuit-glow {
+    0%, 100% { 
+      box-shadow: 0 0 5px hsl(var(--accent) / 0.3);
+    }
+    50% { 
+      box-shadow: 0 0 15px hsl(var(--accent) / 0.8);
+    }
+  }
+  
+  /* Hexagon Decorations */
+  .hex-decoration {
+    width: 24px;
+    height: 24px;
+    background: transparent;
+    border: 1px solid hsl(var(--accent) / 0.4);
+    position: relative;
+    transform: rotate(45deg);
+    animation: hex-rotate 10s linear infinite;
+  }
+  
+  @keyframes hex-rotate {
+    0% { transform: rotate(45deg); }
+    100% { transform: rotate(405deg); }
+  }
+}
+
+/* Animações Puzzle Mágico */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+  }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+

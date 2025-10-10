@@ -1,0 +1,22 @@
+project_id = "zxkfqzepjfsyuyhcouyy"
+
+[functions.on_mission_completed]
+verify_jwt = false
+
+[functions.on_campaign_progress]
+verify_jwt = false
+
+[functions.on_commission_tier_change]
+verify_jwt = false
+
+[functions.puzzle-assistant]
+verify_jwt = false
+
+[functions.b2c-auto-tasks]
+verify_jwt = false
+
+[functions.generate-ai-suggestions]
+verify_jwt = false
+
+[functions.generate-monthly-report]
+verify_jwt = false
