@@ -27,7 +27,7 @@ import AlertsPanel from "@/components/b2b/AlertsPanel";
 import AlertsSummaryCard from "@/components/b2b/AlertsSummaryCard";
 import AlertsQuickActions from "@/components/b2b/AlertsQuickActions";
 import { FollowupActivitiesPanel } from "@/components/activities/FollowupActivitiesPanel";
-import { KAMSubstitutionsPanel } from "@/components/coordination/KAMSubstitutionsPanel";
+import { KAMSsubstitutionsPanel } from "@/components/coordination/KAMSSubstitutionsPanel";
 import { SimulationFollowupsPanel } from "@/components/b2b/SimulationFollowupsPanel";
 
 import { useToast } from "@/hooks/use-toast";

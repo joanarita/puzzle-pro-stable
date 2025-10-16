@@ -1,0 +1,365 @@
+﻿🧩 RELATÓRIO DE AUDITORIA - Puzzle Pro Lovable 10/13/2025 17:25:55
+
+--------------------------------------------
+
+🔍 IMPORTS QUEBRADOS:
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\AccessLogsList.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\AccessLogsList.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\CreateUserDialog.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\CreateUserDialog.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\EditUserDialog.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\EditUserDialog.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\UsersList.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\access-management\UsersList.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\b2b\AlertsQuickActions.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\b2b\CreateContractModal.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\b2b\DirectDealTransferModal.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\b2b\DirectDealTransferModal.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\b2c\RegistoDiario.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\AlertasCoord.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\GestaoRegistos.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\GestaoRegistos.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\GestaoSubstituicoes.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\GestaoSubstituicoes.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\coordenacao\RelatoriosDinamicos.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\crm-ai\ProspectGeneratorModal.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\crm-ai\ProspectGeneratorModal.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\crm-ai\SalesArgumentsModal.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\crm-ai\SalesArgumentsModal.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\direcao\PremiumExtrasStats.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\direcao\SystemFlowTester.tsx → hooks/useSystemFlowTests.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\kam\ActivityTransferNotifications.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\kam\ActivityTransferNotifications.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\mgm\TransferMGMModule.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\mgm\TransferMGMModule.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\reports\MonthlyReportsPanel.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\store-management\CreateStoreDialog.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\store-management\CreateStoreDialog.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\store-management\EditStoreDialog.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\store-management\EditStoreDialog.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\accordion.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\alert-dialog.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\alert.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\avatar.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\badge.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\breadcrumb.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\button.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\calendar.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\card.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\carousel.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\chart.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\checkbox.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\command.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\context-menu.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\dialog.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\drawer.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\dropdown-menu.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\form.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\hover-card.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\input-otp.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\input.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\label.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\menubar.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\navigation-menu.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\pagination.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\popover.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\progress.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\radio-group.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\resizable.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\scroll-area.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\select.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\separator.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\sheet.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\sidebar.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\skeleton.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\slider.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\stat.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\switch.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\table.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\tabs.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\textarea.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\toast.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\toaster.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\toggle-group.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\toggle.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\tooltip.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\ui\use-toast.ts → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\AlertsBell.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\AlertsBell.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\EnchantedButton.tsx → lib/utils.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\PuzzleAssistantChat.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActiveMissionsAndCampaigns.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityAlerts.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityAlerts.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityNotifications.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityNotifications.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityTransfers.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useActivityTransfers.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAdvancedPremiumClubStats.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAISuggestions.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlertConfiguration.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlertConfiguration.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlerts.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlerts.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlertsNotifications.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAlertsNotifications.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAuth.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useAuth.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BAlerts.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BAlerts.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BConfig.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BNotifications.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BNotifications.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BParameters.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BReports.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BReports.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BSimulator.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BStrategyParams.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2BStrategyParams.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2CModule.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2CModule.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2CTasks.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useB2CTasks.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useComercialAIInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useComercialDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useComercialMGMAIInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useComercialRegistosMetrics.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useConsolidatedReports.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useConsolidatedReports.tsx → components/ui/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationAIInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationAlerts.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationAlerts.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationMGMInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationPuzzle.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCoordinationPuzzle.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCRMAI.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCRMAI.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCRMB2B.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useCRMB2B.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDailyMGMGoals.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDashboardComercial.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDealActivities.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionAIInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionAlerts.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionAlerts.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionB2BStats.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionB2BStats.tsx → components/ui/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionPremiumDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionPuzzle.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDirectionPuzzle.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useDraftSimulations.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useEnchantedActions.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useFollowupActivities.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useFollowupActivities.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useGamification.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useGamification.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useGamificationConfig.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useGamificationConfig.tsx → components/ui/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useGlobalReports.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useIntegratedDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useKAMAIInsights.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useKAMAlertPreferences.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useKAMAlertPreferences.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useKAMDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useKAMSubstitutions.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useMGMCoordination.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useMGMCoordination.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useMGMDirection.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useNotifications.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useNotifications.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePartilhaSimulator.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumClubManagement.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumClubManagement.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumCoordinationDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumExtrasManagement.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumExtrasManagement.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePremiumUserExtras.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePuzzleMagico.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePuzzleMagicoModule.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\usePuzzleMagicoModule.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRealtimeGlobal.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRealtimeMissions.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRealtimeMissoesCampanhas.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRealtimeProgresso.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRedeMGM.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRedeMGM.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRegistosDiarios.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRegistosDiarios.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useRegistosHistorico.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useShareModel.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useShareModel.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useSimulationFollowups.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicCampaigns.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicCampaigns.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicMissions.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicMissions.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicStats.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicSuggestions.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useStrategicSuggestions.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useSupabaseActivities.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useSupabaseActivities.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useTParameters.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useUnifiedB2BDashboard.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useUnifiedB2BDashboard.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useValidationWorkflow.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\hooks\useValidationWorkflow.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\integrations\supabase\client.ts → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\coordenacao\B2CMGMCoordination.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\Auth.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\Auth.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CRMB2B.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CRMB2B.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\GamificationCoordination.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\GamificationDirection.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\GamificationDirection.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\PuzzleMagico.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\RegistosComercial.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\RegistosCoordenacao.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\RegistosDirecao.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\RegistosKAM.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\StoreManagement.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\StoreManagement.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\TransferPortfolio.tsx → integrations/supabase/client.tsx NÃO ENCONTRADO
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\TransferPortfolio.tsx → hooks/use-toast.tsx NÃO ENCONTRADO
+
+--------------------------------------------
+
+🎯 BOTÕES SEM onClick:
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\AlertsBell.tsx:103 → <Button variant="ghost" size="icon" className="relative">
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\AlertsBell.tsx:119 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\EnchantedButton.tsx:19 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\GlobalNotificationBanner.tsx:58 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\NotificationBell.tsx:34 → <Button variant="ghost" size="icon" className="relative">
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\NotificationBell.tsx:50 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\PuzzleAssistantChat.tsx:179 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\PuzzleAssistantFloatingButton.tsx:12 → <button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\PWAInstallButton.tsx:67 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\PWAInstallButton.tsx:75 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\components\UserMenu.tsx:37 → <Button variant="ghost" className="relative h-9 w-9 rounded-full">
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\AccessManagement.tsx:33 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\AlertasComercial.tsx:188 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\AlertasComercial.tsx:267 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\Auth.tsx:159 → <Button type="submit" className="w-full bg-gradient-primary hover:shadow-glow" disabled={isLoading}>
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\Auth.tsx:233 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\B2BStrategyParams.tsx:216 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\B2CModule.tsx:261 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:133 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:141 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:224 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:232 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:301 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:309 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ConsolidatedReports.tsx:361 → <Button variant="ghost" size="sm">
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CoordinationPuzzleManagement.tsx:176 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CoordinationPuzzleManagement.tsx:549 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CRMB2B.tsx:212 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\CRMB2B.tsx:219 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\DirectionPuzzleParams.tsx:139 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\DirectionPuzzleParams.tsx:309 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\GamificationDirection.tsx:167 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\GamificationDirection.tsx:220 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:363 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:370 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:596 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:603 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:835 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:842 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:893 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\ParametrizacaoEstrategica.tsx:900 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\StoreManagement.tsx:187 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\TransferPortfolio.tsx:408 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\TransferPortfolio.tsx:415 → <Button
+⚠️  C:\Users\carlo\Downloads\puzzle-enchantment-hub-main\puzzle-enchantment-hub-main\src\pages\TransferPortfolio.tsx:463 → <Button
+
+--------------------------------------------
+
+🗺️ ROTAS SEM COMPONENTE:
+
+--------------------------------------------
+
+♻️ IMPORTS DUPLICADOS:
+⚠️  Duplicado: import { Bell } from "lucide-react";
+⚠️  Duplicado: import { Button } from "@/components/ui/button";
+⚠️  Duplicado: import { Badge } from "@/components/ui/badge";
+⚠️  Duplicado: import { ScrollArea } from "@/components/ui/scroll-area";
+⚠️  Duplicado: import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+⚠️  Duplicado: import { supabase } from "@/integrations/supabase/client";
+⚠️  Duplicado: import { useAuth } from "@/hooks/useAuth";
+⚠️  Duplicado: import { cn } from "@/lib/utils";
+⚠️  Duplicado: import { formatDistanceToNow } from "date-fns";
+⚠️  Duplicado: import { pt } from "date-fns/locale";
+⚠️  Duplicado: import { useState } from "react";
+⚠️  Duplicado: import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+⚠️  Duplicado: import { Badge } from '@/components/ui/badge';
+⚠️  Duplicado: import { Alert, AlertDescription } from '@/components/ui/alert';
+⚠️  Duplicado: import { Skeleton } from '@/components/ui/skeleton';
+⚠️  Duplicado: import { useAuth } from '@/hooks/useAuth';
+⚠️  Duplicado: import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+⚠️  Duplicado: import { LucideIcon } from "lucide-react";
+⚠️  Duplicado: import { Card, CardContent } from '@/components/ui/card';
+⚠️  Duplicado: import { useState, useEffect } from "react";
+⚠️  Duplicado: import { LoadingScreen } from '@/components/LoadingScreen';
+⚠️  Duplicado: import { Button } from '@/components/ui/button';
+⚠️  Duplicado: import { Input } from '@/components/ui/input';
+⚠️  Duplicado: import { supabase } from '@/integrations/supabase/client';
+⚠️  Duplicado: import { toast } from 'sonner';
+⚠️  Duplicado: import { useState } from 'react';
+⚠️  Duplicado: import { useState, useEffect } from 'react';
+⚠️  Duplicado: import { useQuery } from '@tanstack/react-query';
+⚠️  Duplicado: import { useToast } from "@/hooks/use-toast";
+⚠️  Duplicado: import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+⚠️  Duplicado: import { useToast } from '@/hooks/use-toast';
+⚠️  Duplicado: import { useQuery } from "@tanstack/react-query";
+⚠️  Duplicado: import { useAuth } from "./useAuth";
+⚠️  Duplicado: import { useEffect } from "react";
+⚠️  Duplicado: import { useEffect } from 'react';
+⚠️  Duplicado: import { toast } from '@/hooks/use-toast';
+⚠️  Duplicado: import { useState, useEffect, useCallback } from 'react';
+⚠️  Duplicado: import { useMutation, useQuery } from '@tanstack/react-query';
+⚠️  Duplicado: import { useToast } from '@/components/ui/use-toast';
+⚠️  Duplicado: import { toast } from "@/hooks/use-toast";
+⚠️  Duplicado: import { useState, useCallback } from "react";
+⚠️  Duplicado: import { useAuth } from './useAuth';
+⚠️  Duplicado: import { useB2BParameters } from './useB2BParameters';
+⚠️  Duplicado: import confetti from "canvas-confetti";
+⚠️  Duplicado: import { format } from "date-fns";
+⚠️  Duplicado: import { PuzzleAssistantFloatingButton } from "@/components/PuzzleAssistantFloatingButton";
+⚠️  Duplicado: import { Input } from "@/components/ui/input";
+⚠️  Duplicado: import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+⚠️  Duplicado: import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+⚠️  Duplicado: import { useNavigate } from "react-router-dom";
+⚠️  Duplicado: import { ptBR } from "date-fns/locale";
+⚠️  Duplicado: import { usePerformanceMonitor } from "@/hooks/usePerformanceMonitor";
+⚠️  Duplicado: import { Alert, AlertDescription } from "@/components/ui/alert";
+⚠️  Duplicado: import { useNavigate } from 'react-router-dom';
+⚠️  Duplicado: import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+⚠️  Duplicado: import { Label } from '@/components/ui/label';
+⚠️  Duplicado: import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+⚠️  Duplicado: import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+⚠️  Duplicado: import { format } from 'date-fns';
+⚠️  Duplicado: import { ptBR } from 'date-fns/locale';
+⚠️  Duplicado: import { VisaoGeralB2C } from "@/components/b2c-mgm/VisaoGeralB2C";
+⚠️  Duplicado: import { RegistoDiarioForm } from "@/components/b2c-mgm/RegistoDiarioForm";
+⚠️  Duplicado: import { RedeMGM } from '@/components/b2c/RedeMGM';
+⚠️  Duplicado: import { AdvancedPremiumClubCard } from '@/components/coordenacao/AdvancedPremiumClubCard';
+⚠️  Duplicado: import { MonthlyReportsPanel } from '@/components/reports/MonthlyReportsPanel';
+⚠️  Duplicado: import { Progress } from "@/components/ui/progress";
+⚠️  Duplicado: import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+⚠️  Duplicado: import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, PieChart, Pie, Cell } from "recharts";
+⚠️  Duplicado: import { Label } from "@/components/ui/label";
+⚠️  Duplicado: import { Textarea } from "@/components/ui/textarea";
+⚠️  Duplicado: import { GamificationBadge } from "@/components/gamification/GamificationBadge";
+⚠️  Duplicado: import { GamificationLeaderboard } from "@/components/gamification/GamificationLeaderboard";
+⚠️  Duplicado: import { useGamification } from "@/hooks/useGamification";
+⚠️  Duplicado: import { Trophy, Target, Zap, Star } from "lucide-react";
+⚠️  Duplicado: import { GestaoRegistos } from "@/components/coordenacao/GestaoRegistos";
+⚠️  Duplicado: import { HistoricoRegistosList } from "@/components/coordenacao/HistoricoRegistosList";
+⚠️  Duplicado: import { PuzzleGrid } from "@/components/puzzle-magico/PuzzleGrid";
+⚠️  Duplicado: import { PuzzleUnlockAnimation } from "@/components/puzzle-magico/PuzzleUnlockAnimation";
+
+--------------------------------------------
+
+✅ Auditoria concluída. Relatório disponível em: audit/report.txt

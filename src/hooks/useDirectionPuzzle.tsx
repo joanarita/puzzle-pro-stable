@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
-import { toast } from "@/hooks/use-toast";
+import { useToast } from "@/hooks/use-toast";
 
 export interface PuzzleConfig {
   id?: string;
@@ -34,6 +34,7 @@ export interface RewardAnalytics {
 }
 
 export function useDirectionPuzzle() {
+  const { toast } = useToast();
   const queryClient = useQueryClient();
 
   // Fetch all puzzles

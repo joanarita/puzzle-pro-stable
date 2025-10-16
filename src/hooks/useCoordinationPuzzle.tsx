@@ -1,6 +1,6 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
-import { toast } from "@/hooks/use-toast";
+import { useToast } from "@/hooks/use-toast";
 
 export interface TeamMemberPuzzle {
   user_id: string;
@@ -26,6 +26,7 @@ export interface CampaignStats {
 }
 
 export function useCoordinationPuzzle(role?: string) {
+  const { toast } = useToast();
   const queryClient = useQueryClient();
 
   // Fetch global puzzle average

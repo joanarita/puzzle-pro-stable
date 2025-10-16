@@ -1,7 +1,15 @@
+import React from "react";
 import ReactDOM from "react-dom/client";
-import { AppBootstrap } from "@/App.bootstrap";
-import "./index.css";
+import { AuthProvider } from "@/hooks/useAuth";
+import { Toaster } from "@/ui/toaster";
+import "@/index.css";
+import AppBootstrap from "@/App.bootstrap";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
-  <AppBootstrap />
+  <React.StrictMode>
+    <AuthProvider>
+      <AppBootstrap />
+      <Toaster />
+    </AuthProvider>
+  </React.StrictMode>
 );

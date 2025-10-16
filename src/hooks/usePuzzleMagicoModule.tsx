@@ -1,7 +1,7 @@
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "./useAuth";
-import { toast } from "@/hooks/use-toast";
+import { useToast } from "@/hooks/use-toast";
 import { format } from "date-fns";
 
 export interface Mission {
@@ -49,6 +49,7 @@ export interface Conquista {
 }
 
 export function usePuzzleMagicoModule() {
+  const { toast } = useToast();
   const { profile } = useAuth();
   const queryClient = useQueryClient();
   const currentMonth = format(new Date(), "yyyy-MM-01");
